@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>QueueLess</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>QueueLess</h1>
+    <h2>Smart Queue Management System</h2>
+
+    <div class="container">
+
+        <h3>Generate New Token</h3>
+
+        <input type="text" id="customerName"
+               placeholder="Customer Name">
+
+        <input type="text" id="service"
+               placeholder="Service">
+
+        <button onclick="createToken()">
+            Generate Token
+        </button>
+
+        <h3>Token Details</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Token</th>
+                    <th>Name</th>
+                    <th>Service</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody id="tokenList"></tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
